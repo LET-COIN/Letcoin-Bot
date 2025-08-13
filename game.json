@@ -1,0 +1,8 @@
+{
+  "image_base_production": 10.0,
+  "level_growth": 1.26,
+  "cheap_level_cap": 20,
+  "cheap_base_cost": 1000,
+  "expensive_start_level": 21,
+  "expensive_base_cost": 500000
+}

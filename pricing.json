@@ -1,0 +1,27 @@
+{
+  "BOX_LEGENDARY": {
+    "ton": 83,
+    "stars": 8300,
+    "reward_letcoin": 50000000
+  },
+  "BOX_EPIC": {
+    "ton": 32,
+    "stars": 3200,
+    "reward_letcoin": 13000000
+  },
+  "BOX_RARE": {
+    "ton": 16,
+    "stars": 1600,
+    "reward_letcoin": 4000000
+  },
+  "BOX_UNCOMMON": {
+    "ton": 7,
+    "stars": 700,
+    "reward_letcoin": 700000
+  },
+  "BOX_COMMON": {
+    "ton": 1,
+    "stars": 100,
+    "reward_letcoin": 100000
+  }
+}
